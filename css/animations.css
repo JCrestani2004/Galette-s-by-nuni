@@ -1,0 +1,21 @@
+/* css/animations.css */
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .floater, .hero-art-img, .btn { animation: none !important; transition: none !important; }
+}
+
+/* small hover micro-animations */
+.main-nav a { transition: transform .18s ease, background .18s ease, color .18s ease; }
+.btn:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(42,13,5,0.12); }
+
+/* Reveal simple fade-in for later use */
+.fade-in {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.fade-in.is-visible {
+  opacity:1;
+  transform: translateY(0);
+}

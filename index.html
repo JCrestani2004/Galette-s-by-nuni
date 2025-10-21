@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Galette's by Nuni</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/media.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- favicon opcional -->
+    <link rel="shortcut icon" href="src/img/logo.ico" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#" class="brand">
+          <img src="src/img/logo1.png" alt="Galette's by Nuni" class="logo" />
+        </a>
+
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <i class="bx bx-menu nav-icon open-icon"></i>
+          <i class="bx bx-x nav-icon close-icon"></i>
+        </button>
+
+        <nav class="main-nav" id="main-nav">
+          <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#destacados">Destacados</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#about">Conócenos</a></li>
+            <li><a href="#pedidos">Pedidos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <div class="hero-inner container">
+          <div class="hero-copy">
+            <h1 class="hero-title">Galette’s by Nuni</h1>
+            <p class="hero-sub">
+              Endulza tu día con nuestras galletas y brownies artesanales.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#catalogo">Ver catálogo</a>
+              <a class="btn btn-ghost" href="#pedidos">Hacer pedido</a>
+            </div>
+          </div>
+
+          <figure class="hero-art">
+            <!-- Imagen decorativa grande (opcional) -->
+            <img
+              src="src/img/cookies/cookies3.png"
+              alt="Galletas"
+              class="hero-art-img"
+            />
+          </figure>
+        </div>
+
+        <!-- Galletas flotantes (usa PNGs con fondo transparente en src/img/cookies/) -->
+        <div class="floaters">
+          <div class="floater floater--1" data-speed="0.6" aria-hidden="true">
+            <img src="src/img/cookies/cookie6.png" alt="" />
+          </div>
+          <div class="floater floater--2" data-speed="0.9" aria-hidden="true">
+            <img src="src/img/cookies/cookie1-1.png" alt="" />
+          </div>
+          <div class="floater floater--3" data-speed="0.7" aria-hidden="true">
+            <img src="src/img/cookies/cookie3.png" alt="" />
+          </div>
+          <!-- Fallback visual si no tienes imágenes: se muestran círculos CSS -->
+          <div class="floater floater--fallback" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- DESTACADOS -->
+      <section id="destacados" class="featured">
+        <div class="container">
+          <div class="section-header fade-in">
+            <h2 class="section-title">Nuestros Destacados</h2>
+            <p class="section-subtitle">
+              Descubre las delicias más pedidas por nuestros clientes
+            </p>
+          </div>
+
+          <div class="featured-grid">
+            <!-- Card 1 -->
+            <article class="product-card fade-in">
+              <div class="badge">Nuevo</div>
+              <img
+                src="src/img/cookies/cookie3.png"
+                alt="Galletas Marshmellow"
+                class="product-img"
+                loading="lazy"
+              />
+              <h3 class="product-name">Galletas Marshmellow</h3>
+              <p class="product-desc">
+                Crujientes por fuera y suaves por dentro con trozos de
+                malvavisco.
+              </p>
+              <button class="btn btn-primary">Ver más</button>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="product-card fade-in">
+              <div class="badge highlight">Top</div>
+              <img
+                src="src/img/brownies/brownie.png"
+                alt="Brownie Clásico"
+                class="product-img"
+                loading="lazy"
+              />
+              <h3 class="product-name">Brownie Clásico</h3>
+              <p class="product-desc">
+                Intenso sabor a cacao con textura húmeda y suave.
+              </p>
+              <button class="btn btn-primary">Ver más</button>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="product-card fade-in">
+              <div class="badge">Favorito</div>
+              <img
+                src="src/img/cookies/cookie1-1.png"
+                alt="Galletas de Milka"
+                class="product-img"
+                loading="lazy"
+              />
+              <h3 class="product-name">Galletas de Milka</h3>
+              <p class="product-desc">
+                100gr de galleta con chunks de chocolate y relleno de Milka
+              </p>
+              <button class="btn btn-primary">Ver más</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATÁLOGO -->
+      <section id="catalogo" class="catalogo">
+        <div class="container">
+          <div class="section-header fade-in">
+            <h2 class="section-title">Nuestro Catálogo</h2>
+            <p class="section-subtitle">
+              Elige entre nuestras delicias recién horneadas
+            </p>
+          </div>
+
+          <!-- Filtros -->
+          <div class="catalogo-filtros fade-in">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="galletas">Galletas</button>
+            <button class="filter-btn" data-filter="brownies">Brownies</button>
+          </div>
+
+          <!-- Productos -->
+          <div class="catalogo-grid" id="catalogo-grid">
+            <!-- Los productos se insertan dinámicamente con JS -->
+          </div>
+        </div>
+      </section>
+
+      <section id="pedidos" class="pedidos">
+        <div class="container pedidos-container fade-in">
+          <div class="pedidos-info">
+            <h2 class="section-title">Haz tu Pedido</h2>
+            <p class="section-subtitle">
+              Cuéntanos qué delicia quieres probar hoy 🍪<br />
+              ¡Horneamos cada pedido con amor y frescura!
+            </p>
+          </div>
+
+          <div class="pedidos-formulario">
+            <form id="pedido-form" class="pedido-form">
+              <input
+                type="text"
+                name="nombre"
+                id="nombre"
+                placeholder="Tu nombre"
+                required
+              />
+
+              <select id="producto" name="producto" required>
+                <option value="">Selecciona tu producto</option>
+                <option value="Galletas Marshmellow">
+                  Galletas Marshmellow
+                </option>
+                <option value="Galletas Milka">Galletas Milka</option>
+                <option value="Brownie Clásico">Brownie Clásico</option>
+                <option value="Brownie Oreo">Brownie Oreo</option>
+                <option value="Galletas Avena & Miel">
+                  Galletas Avena & Miel
+                </option>
+              </select>
+
+              <input
+                type="number"
+                id="cantidad"
+                name="cantidad"
+                placeholder="Cantidad"
+                min="1"
+                required
+              />
+
+              <textarea
+                id="direccion"
+                name="direccion"
+                rows="2"
+                placeholder="Tu dirección de entrega"
+                required
+              ></textarea>
+
+              <select id="metodoPago" name="metodo-pago" required>
+                <option value="">Selecciona tu metodo de pago</option>
+                <option value="Divisas">Divisas</option>
+                <option value="Pago Movil">Pago Movil</option>
+                <option value="Zelle">Zelle</option>
+              </select>
+
+              <button type="submit" class="btn btn-primary">
+                Enviar pedido por WhatsApp
+              </button>
+            </form>
+
+            <p class="form-feedback" id="form-feedback"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Aquí irán las siguientes secciones en próximas entregas:
+         - about (#about)
+         - footer
+    --></main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-brand">
+          <img
+            src="src/img/logo1.png"
+            alt="Galette's by Nuni"
+            class="footer-logo"
+          />
+          <h3>Galette's by Nuni</h3>
+          <p>Endulzando momentos desde el primer mordisco 🍪</p>
+        </div>
+
+        <div class="footer-info">
+          <h4>Contacto</h4>
+          <p><i class="bx bx-map"></i> Valencia, Carabobo, Venezuela</p>
+          <p>
+            <i class="bx bx-envelope"></i>
+            <a href="mailto:galettesbynuni@gmail.com"
+              >galettesbynuni@gmail.com</a
+            >
+          </p>
+          <p>
+            <i class="bx bxl-whatsapp"></i>
+            <a href="https://wa.me/584144305002" target="_blank"
+              >+58 414 430 5002</a
+            >
+          </p>
+        </div>
+
+        <div class="footer-social">
+          <h4>Síguenos</h4>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/galettesbynuni/?igsh=ZWFuMDQ3bnJjeXMy#"
+              target="_blank"
+              class="social-link"
+              ><i class="bx bxl-instagram"></i
+            ></a>
+            <a
+              href="https://www.tiktok.com/@galettesbynuni?_t=ZM-90Zdx6kpgN9&_r=1"
+              target="_blank"
+              class="social-link"
+              ><i class="bx bxl-tiktok"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL DE PRODUCTO -->
+    <div class="product-modal" id="product-modal" aria-hidden="true">
+      <div class="modal-overlay" id="modal-overlay"></div>
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="modal-close" id="modal-close" aria-label="Cerrar modal">
+          <i class="bx bx-x"></i>
+        </button>
+        <div class="modal-body">
+          <img src="" alt="Producto" class="modal-img" id="modal-img" />
+          <div class="modal-info">
+            <h3 id="modal-title" class="modal-title"></h3>
+            <p id="modal-desc" class="modal-desc"></p>
+            <p id="modal-price" class="modal-price"></p>
+            <a href="#pedidos" class="btn btn-primary modal-btn"
+              >Hacer pedido</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+    <script src="js/modal.js"></script>
+  </body>
+</html>
